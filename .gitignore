@@ -1,32 +1,38 @@
-node_modules/
-dist/
-out/
-.webpack/
-*.env
-.env.*
-.dev.vars
+```
+# Build results
+**/bin/
+**/obj/
+**/out/
 
-# Electron
-release/
-*.dmg
-*.exe
-*.msi
-*.nsis
-
-# IDE
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+.vs/
 .vscode/
-.idea/
-*.swp
-*.swo
 
-# OS
-Thumbs.db
-Desktop.ini
-.DS_Store
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]64/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+[Bb]uilds/
+**/[Aa]rtifacts/
 
-# Build artifacts
-*.tsbuildinfo
+# Visual Studio Code
+.vscode/
 
-# Local Whisper binaries & models (downloaded separately, see docs/voice-and-tts.md)
-bin/
-models/
+# Environment specific settings
+.env
+.env.local
+*.env
+*.local
+```

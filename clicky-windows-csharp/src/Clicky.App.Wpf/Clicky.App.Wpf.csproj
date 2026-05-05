@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Clicky.App.Wpf</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Clicky.Core\Clicky.Core.csproj" />
+    <ProjectReference Include="..\Clicky.UIAutomation\Clicky.UIAutomation.csproj" />
+    <ProjectReference Include="..\Clicky.Overlay\Clicky.Overlay.csproj" />
+    <ProjectReference Include="..\Clicky.Llm\Clicky.Llm.csproj" />
+    <ProjectReference Include="..\Clicky.Actions\Clicky.Actions.csproj" />
+    <ProjectReference Include="..\Clicky.Voice\Clicky.Voice.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.0" />
+    <PackageReference Include="Hardcodet.NotifyIcon.Wpf" Version="2.0.1" />
+  </ItemGroup>
+
+</Project>

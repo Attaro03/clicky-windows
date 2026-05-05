@@ -1,0 +1,16 @@
+<Window x:Class="Clicky.App.Wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Clicky - Windows Automation Assistant" 
+        Height="450" 
+        Width="800"
+        WindowState="Minimized"
+        ShowInTaskbar="False"
+        Opacity="0">
+    <Grid>
+        <TextBlock Text="Clicky läuft im Hintergrund. Nutzen Sie den Hotkey oder das Tray-Icon." 
+                   HorizontalAlignment="Center" 
+                   VerticalAlignment="Center"
+                   TextWrapping="Wrap"/>
+    </Grid>
+</Window>
